@@ -1,0 +1,21 @@
+{
+  "base_id": "epub-browser-extra-tnas",
+  "version": "1.0.0",
+  "records": [
+    {
+      "platform": "aarch64",
+      "app_id": "epub-browser-extra-tnas-arm64",
+      "path": "epub-browser-extra-tnas_aarch64_1.0.0.tar.gz",
+      "sha256": "e99541d1347c7b4fd53674fc26f51583c04fa902bd969f9760a1a1cddedb4790"
+    },
+    {
+      "platform": "x86_64",
+      "app_id": "epub-browser-extra-tnas-x86_64",
+      "path": "epub-browser-extra-tnas_x86_64_1.0.0.tar.gz",
+      "sha256": "75e1f2a7279f43faaed0051a40dfdd1ccf0b351e9653aaa470554993e3c8ca47"
+    }
+  ],
+  "status": "offline_split_package_prepared",
+  "source_archives_untouched": true,
+  "terramaster_submission": false
+}
