@@ -1,0 +1,7 @@
+services:
+  app:
+    image: see-spec
+    ports:
+      - "0"
+    volumes:
+    restart: unless-stopped
