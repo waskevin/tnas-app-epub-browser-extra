@@ -1,7 +1,16 @@
+version: "3.8"
 services:
-  app:
-    image: see-spec
-    ports:
-      - "0"
-    volumes:
+  epub-browser-extra-tnas:
+    image: dfface/epub-browser:2.20.2
     restart: unless-stopped
+    user: "1000:1000"
+    ports:
+      - "18580:80"
+    volumes:
+      - ./Library:/app/Library
+      - ./EpubBrowserFiles:/app/EpubBrowserFiles
+    environment:
+      TZ: Asia/Shanghai
+    security_opt:
+      - no-new-privileges:true
+    cap_drop: [ALL]
