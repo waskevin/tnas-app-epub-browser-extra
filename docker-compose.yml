@@ -1,7 +1,7 @@
 version: "3.8"
 services:
   epub-browser-extra-tnas:
-    image: dfface/epub-browser:2.20.2
+    image: docker.io/dfface/epub-browser@sha256:1a74acf739b27b9d0285e926f7572a764604a6f9d6e1c2c43ba6deb703915b4a
     restart: unless-stopped
     user: "1000:1000"
     ports:
