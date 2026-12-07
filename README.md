@@ -9,3 +9,5 @@ Offline-prepared dual-architecture materials for `linux/amd64` and `linux/arm64`
 - Runtime user: `1000:1000`
 - Runtime evidence: `publish/extra100-epub-browser-runtime-x86-20261206.json`, `publish/extra100-epub-browser-runtime-arm64-20261206-r3.json` (HTTP 200, persistence passed)
 - Submission status: offline_only_not_submitted
+- App IDs: `epub-browser-extra-tnas`, `epub-browser-extra-tnas-arm64`
+- Package version: `1.0.1`
